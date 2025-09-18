@@ -34,8 +34,6 @@
                 android:textColor="#1D96B4"
                 android:textSize="20dp"
                 android:textStyle="bold"
-
-
                 />
 
             <TextView

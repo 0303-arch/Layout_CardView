@@ -13,64 +13,39 @@
         android:layout_width="350dp"
         android:layout_height="400dp">
 
-        <LinearLayout
-
+        <RelativeLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
+
             <ImageView
                 android:layout_width="match_parent"
-                android:layout_height="220dp"
+                android:layout_height="wrap_content"
                 android:layout_gravity="center"
                 android:scaleType="centerCrop"
                 android:src="@drawable/computer" />
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_gravity="center"
-                android:text="Intel"
-                android:textColor="#1D96B4"
-                android:textSize="20dp"
-                android:textStyle="bold"
-                />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginLeft="5dp"
-                android:text="Subtítulo" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginLeft="5dp"
-                android:text="Intel Corporation é uma empresa multinacional e de tecnologia sediada em Santa Clara, Califórnia, no Vale do Silício." />
-
             <LinearLayout
+                android:gravity="center"
+                android:orientation="horizontal"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal">
+                android:layout_height="match_parent">
 
                 <com.google.android.material.button.MaterialButton
-                    style="@style/Widget.Material3.CompoundButton.Switch"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+
                     android:layout_marginTop="30dp"
                     android:text="Ação 1" />
 
-                <com.google.android.material.button.MaterialButton
-                    style="@style/Widget.Material3.CompoundButton.Switch"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginLeft="20dp"
-                    android:layout_marginTop="30dp"
-                    android:text="Ação 2" />
-
             </LinearLayout>
 
-        </LinearLayout>
+
+
+
+
+        </RelativeLayout>
 
     </com.google.android.material.card.MaterialCardView>
 
